@@ -1,0 +1,12 @@
+{
+  "name": "management-system",
+  "version": "1.0.0",
+  "description": "Business management system: bookings, customers, invoices, expenses, HRM, payroll, reports",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
